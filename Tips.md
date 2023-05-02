@@ -83,7 +83,7 @@ Fetch returns a javascript promise
 
 :arrow_right: **fetch('https://dog.ceo/api/breeds/image/random')**
 
-Once we have the data back, then I to turn that data into JSON 
+Once we have the data back, then I turn that data into JSON 
 
 :arrow_right: **.then(response => response.json())**
 
@@ -92,4 +92,6 @@ and finally, we do whatever we want with that JSON data
 :arrow_right: **.then(json => console.log(json))**
 
  
+![image](https://user-images.githubusercontent.com/43184649/235785792-b4904578-84ef-44a7-8828-4babe5828631.png)
+
 
