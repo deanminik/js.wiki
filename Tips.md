@@ -22,9 +22,8 @@ const weatherScore = (weather) => {
 
     let score
   
-    weather == 'rainy' ? score = 1: ''
-    weather == 'sunny' ? score = -1: ''
-    weather != 'rainy' &&  weather != 'sunny' ? score = 0: ''
+    weather == 'rainy' ? score = 1: score = 0
+    weather == 'sunny' ? score = -1: score = 0
   
   
   return score
