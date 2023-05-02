@@ -81,11 +81,11 @@ Asynchronous programming. So it doesn't matter the order, this returns the resul
 
 Fetch returns a javascript promise
 
-**fetch('https://dog.ceo/api/breeds/image/random')**
+:arrow_right: **fetch('https://dog.ceo/api/breeds/image/random')**
 
 Once we have the data back, then I to turn that data into JSON 
 
-**.then(response => response.json())**
+:arrow_right: **.then(response => response.json())**
 
 and finally, we do whatever we want with that JSON data
 
