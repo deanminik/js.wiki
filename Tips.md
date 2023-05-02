@@ -76,7 +76,6 @@ status : "success"
 To find data from somewhere.
 
 Asynchronous programming. So it doesn't the order, this returns the result when it finishes.
-![image](https://user-images.githubusercontent.com/43184649/235781905-ad2fb97b-9085-42c5-8cc3-659c934307a0.png)
 
 ![Screenshot_2023-05-02_14-46-49](https://user-images.githubusercontent.com/43184649/235782284-168b4f93-72ea-4c3c-8b97-7cff17bbcdc0.jpeg)
 
