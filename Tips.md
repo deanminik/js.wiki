@@ -29,3 +29,16 @@ fruits = ['🍌', '🍎', '🍊', '🍐']
 console.log(randomSelectFromArray(fruits)) //output maybe 🍐
 
 ```
+
+### Arrays
+
+#### Loops
+
+##### forEach
+
+```
+const array1 = ['🍌', '🍎', '🍊', '🍐']
+
+array1.forEach(element => console.log(element)); //output '🍌', '🍎', '🍊', '🍐'
+
+```
