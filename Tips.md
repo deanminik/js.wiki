@@ -59,3 +59,14 @@ const array1 = ['🍌', '🍎', '🍊', '🍐']
 array1.forEach(element => console.log(element)); //output '🍌', '🍎', '🍊', '🍐'
 
 ```
+
+API
+
+```
+fetch('https://dog.ceo/api/breeds/image/random')
+  .then(response => response.json())
+  .then(json => console.log(json))
+```
+output 
+message : "https://images.dog.ceo/breeds/terrier-bedlington/n02093647_2027.jpg"
+status : "success"
