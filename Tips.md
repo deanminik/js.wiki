@@ -71,13 +71,25 @@ output
 message : "https://images.dog.ceo/breeds/terrier-bedlington/n02093647_2027.jpg"
 status : "success"
 
-### fecth 
+### fetch 
 
 To find data from somewhere.
 
-Asynchronous programming. So it doesn't the order, this returns the result when it finishes.
+Asynchronous programming. So it doesn't matter the order, this returns the result when it finishes.
 
 ![Screenshot_2023-05-02_14-46-49](https://user-images.githubusercontent.com/43184649/235782284-168b4f93-72ea-4c3c-8b97-7cff17bbcdc0.jpeg)
+
+Fetch returns a javascript promise
+
+**fetch('https://dog.ceo/api/breeds/image/random')**
+
+Once we have the data back, then I to turn that data into JSON 
+
+**.then(response => response.json())**
+
+and finally, we do whatever we want with that JSON data
+
+**.then(json => console.log(json))**
 
  
 
