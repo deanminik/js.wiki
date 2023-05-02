@@ -89,7 +89,7 @@ Once we have the data back, then I to turn that data into JSON
 
 and finally, we do whatever we want with that JSON data
 
-**.then(json => console.log(json))**
+:arrow_right: **.then(json => console.log(json))**
 
  
 
