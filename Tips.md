@@ -51,6 +51,14 @@ console.log(randomSelectFromArray(fruits)) //output maybe 🍐
 
 #### Loops
 
+#### map
+
+map is a kind of loop that returns an array 
+
+```
+myArray.map(forEachElementDoSomething => {console.log('...')})
+```
+
 ##### forEach
 
 ```
@@ -59,6 +67,21 @@ const array1 = ['🍌', '🍎', '🍊', '🍐']
 array1.forEach(element => console.log(element)); //output '🍌', '🍎', '🍊', '🍐'
 
 ```
+##### for
+```
+  for(EachElement in objectOrArray){
+    // console.log(stat)
+  }
+```
+
+##### Return an array of another array or object 
+
+console.log(Object.keys(character.powerstats)) //output 
+
+![image](https://user-images.githubusercontent.com/43184649/236043544-0284e369-2a5e-4c20-91b3-1a11192de4c6.png)
+
+![image](https://user-images.githubusercontent.com/43184649/236044511-42c411f3-cb00-46ef-8c66-7e732c9bac86.png)
+
 
 ## API
 
