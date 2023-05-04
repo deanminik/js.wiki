@@ -119,6 +119,11 @@ status : "success"
 
 ### fetch 
 
+Fetch is a promise 
+
+![image](https://user-images.githubusercontent.com/43184649/236115624-a1bb3705-f585-47c1-bb3e-a9d9884a5190.png)
+
+
 To find data from somewhere.
 
 Asynchronous programming. So it doesn't matter the order, this returns the result when it finishes.
