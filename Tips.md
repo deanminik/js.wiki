@@ -190,7 +190,7 @@ use this:
 ![image](https://user-images.githubusercontent.com/43184649/236130731-bf755ecd-71b5-4ccd-a9fb-2466d1749cfe.png)
 
 Why we called the function in that way and not with a console.log at the beginning? The reason is that we are
-calling a function that is a **promise**  
+calling a function that is a **promise** with an **Async task**
 
 ![image](https://user-images.githubusercontent.com/43184649/236131071-e9e8f05d-e72f-45f2-84bf-dc883fb2ca96.png)
 
