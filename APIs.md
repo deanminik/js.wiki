@@ -37,3 +37,7 @@ The reason is **await** needs to work with **async** so the recommendation is to
 
 ![image](https://user-images.githubusercontent.com/43184649/236333271-eecde546-2cf2-4808-861b-be96705f9cff.png)
 
+Another suggestion is to change the function Text into json() to be able to access to the specific data easily. Thas for this API, remember every API is different 
+
+![image](https://user-images.githubusercontent.com/43184649/236334624-e460f5ea-3516-41f1-aef3-3f9ac011ff0c.png)
+ 
