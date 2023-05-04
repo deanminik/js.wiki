@@ -18,9 +18,22 @@ You can select the language to work
 
 ![image](https://user-images.githubusercontent.com/43184649/236323024-3fdb7165-3500-41d9-80b9-34927d8d9391.png)
 
-In this weather api you can test it adding the lat and log of the area you are looking for 
+In this weather API you can test it by adding the lat and log of the area you are looking for 
 
 ![image](https://user-images.githubusercontent.com/43184649/236325968-c5f8c701-10ca-4078-bb76-42290096d318.png)
 
 
+## Error with fetch provided
+
+Sometimes when you want a js fetch code provided like this 
+
+![image](https://user-images.githubusercontent.com/43184649/236330596-24ba614e-ef1a-4ad2-9d37-b9396c20c734.png)
+
+This can generate an error like this: 
+
+![image](https://user-images.githubusercontent.com/43184649/236330795-e215f929-da07-4923-be15-b1728efc8fbd.png)
+
+The reason is **await** needs to work with **async** so the recommendation is to create a function like this: 
+
+![image](https://user-images.githubusercontent.com/43184649/236333271-eecde546-2cf2-4808-861b-be96705f9cff.png)
 
