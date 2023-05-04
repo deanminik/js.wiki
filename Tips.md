@@ -185,6 +185,24 @@ use this:
 
 ![image](https://user-images.githubusercontent.com/43184649/236126278-be0e643e-ebd5-43ab-a515-f340c8468881.png)
 
-**another example working with values**
+**Another example of working with values**
 
 ![image](https://user-images.githubusercontent.com/43184649/236130731-bf755ecd-71b5-4ccd-a9fb-2466d1749cfe.png)
+
+Why we called the function in that way and not with a console.log at the beginning? The reason is that we are
+calling a function that is a **promise**  
+
+![image](https://user-images.githubusercontent.com/43184649/236131071-e9e8f05d-e72f-45f2-84bf-dc883fb2ca96.png)
+
+So to extract the value there are 2 ways: 
+
+Adding a **await**
+
+![image](https://user-images.githubusercontent.com/43184649/236131310-ef19dab2-f07b-48b5-8f10-21b9c8eaa249.png)
+
+or 
+
+![image](https://user-images.githubusercontent.com/43184649/236131370-a4b8f4d1-42d8-4a8e-b46a-652b5ecacf16.png)
+
+
+
