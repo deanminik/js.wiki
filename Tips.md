@@ -117,4 +117,8 @@ and finally, we do whatever we want with that JSON data
  
 ![image](https://user-images.githubusercontent.com/43184649/235785792-b4904578-84ef-44a7-8828-4babe5828631.png)
 
+## Asynchronous
+
+![image](https://user-images.githubusercontent.com/43184649/236110030-01616521-9100-4941-a679-e7629c5f00a9.png)
+
 
