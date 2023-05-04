@@ -20,6 +20,7 @@ You can select the language to work
 
 In this weather api you can test it adding the lat and log of the area you are looking for 
 
-![image](https://user-images.githubusercontent.com/43184649/236324677-9b066c7f-88e0-464e-8134-5dcbc4decaad.png)
+![image](https://user-images.githubusercontent.com/43184649/236325968-c5f8c701-10ca-4078-bb76-42290096d318.png)
+
 
 
