@@ -147,5 +147,33 @@ and finally, we do whatever we want with that JSON data
 
 #### Async & Await 
 
+If you will go to consume something from the internet the %99 you will use a synchronous method
 
+```
+const getDog = asyn () => {
+  
+}
+```
+
+**This is without Async & Await**
+
+```
+fetch('https://dog.ceo/api/breeds/image/random')
+  .then(response => response.json())
+  .then(json => console.log(json))
+
+```
+
+**This is with Async & Await best option and clean**
+
+```
+const getDog = async () => {
+  const url = 'https://dog.ceo/api/breeds/image/random'
+  const response = await fetch(url)
+  const data = await response.json()
+  console.log(data)
+}
+```
+
+![image](https://user-images.githubusercontent.com/43184649/236122066-5cbfb94a-1b58-43ec-a53c-0c0e1c74ef58.png)
 
