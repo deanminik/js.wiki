@@ -92,7 +92,21 @@ console.log(Object.keys(character.powerstats)) //output
 ![image](https://user-images.githubusercontent.com/43184649/236044511-42c411f3-cb00-46ef-8c66-7e732c9bac86.png)
 
 
-## API
+
+## Asynchronous
+
+**Metaphoric example  **
+
+![image](https://user-images.githubusercontent.com/43184649/236110030-01616521-9100-4941-a679-e7629c5f00a9.png)
+
+### Promises - Asynchronous Programming
+
+![image](https://user-images.githubusercontent.com/43184649/236112267-2e970bdb-8795-46e6-8601-75c108bf1868.png)
+
+![image](https://user-images.githubusercontent.com/43184649/236113042-03b57fbd-eaa7-40e7-bf40-2c89d8030d3d.png)
+
+
+### API
 
 ```
 fetch('https://dog.ceo/api/breeds/image/random')
@@ -125,18 +139,6 @@ and finally, we do whatever we want with that JSON data
 
  
 ![image](https://user-images.githubusercontent.com/43184649/235785792-b4904578-84ef-44a7-8828-4babe5828631.png)
-
-## Asynchronous
-
-**Metaphoric example  **
-
-![image](https://user-images.githubusercontent.com/43184649/236110030-01616521-9100-4941-a679-e7629c5f00a9.png)
-
-### Promises - Asynchronous Programming
-
-![image](https://user-images.githubusercontent.com/43184649/236112267-2e970bdb-8795-46e6-8601-75c108bf1868.png)
-
-![image](https://user-images.githubusercontent.com/43184649/236113042-03b57fbd-eaa7-40e7-bf40-2c89d8030d3d.png)
 
 
 
