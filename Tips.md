@@ -46,6 +46,15 @@ fruits = ['🍌', '🍎', '🍊', '🍐']
 console.log(randomSelectFromArray(fruits)) //output maybe 🍐
 
 ```
+### Random value from an array
+
+![image](https://user-images.githubusercontent.com/43184649/236114128-ede88ed9-1795-43b9-8404-fdd2eba8069c.png)
+
+this (Math.random() * 4) will select from index 0 to 3
+
+```
+const randomNumber = [100, 200, 300, 400][Math.floor(Math.random() * 4)]
+```
 
 ### Arrays
 
