@@ -185,4 +185,6 @@ use this:
 
 ![image](https://user-images.githubusercontent.com/43184649/236126278-be0e643e-ebd5-43ab-a515-f340c8468881.png)
 
+**another example working with values**
 
+![image](https://user-images.githubusercontent.com/43184649/236130731-bf755ecd-71b5-4ccd-a9fb-2466d1749cfe.png)
