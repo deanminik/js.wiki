@@ -119,6 +119,10 @@ and finally, we do whatever we want with that JSON data
 
 ## Asynchronous
 
+**Metaphoric example  **
+
 ![image](https://user-images.githubusercontent.com/43184649/236110030-01616521-9100-4941-a679-e7629c5f00a9.png)
+
+### Promises - Asynchronous Programming
 
 
