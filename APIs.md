@@ -41,3 +41,25 @@ Another suggestion is to change the function Text into json() to be able to acce
 
 ![image](https://user-images.githubusercontent.com/43184649/236334624-e460f5ea-3516-41f1-aef3-3f9ac011ff0c.png)
  
+```
+const url = 'https://weatherapi-com.p.rapidapi.com/current.json?q=cartago%20costa%20rica';
+const options = {
+  method: 'GET',
+  headers: {
+    'X-RapidAPI-Key': 'c9cab0867dmsh371fc99a2707436p10de1fjsn3ca7812a559c',
+    'X-RapidAPI-Host': 'weatherapi-com.p.rapidapi.com'
+  }
+};
+
+const test = async () => {
+  try {
+    const response = await fetch(url, options);
+    const result = await response.json();
+    console.log(result);
+  } catch (error) {
+    console.error(error);
+  }
+}
+
+test()
+```
