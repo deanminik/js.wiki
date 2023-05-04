@@ -125,4 +125,6 @@ and finally, we do whatever we want with that JSON data
 
 ### Promises - Asynchronous Programming
 
+![image](https://user-images.githubusercontent.com/43184649/236112267-2e970bdb-8795-46e6-8601-75c108bf1868.png)
+
 
