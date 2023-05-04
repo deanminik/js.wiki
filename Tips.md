@@ -93,13 +93,13 @@ console.log(Object.keys(character.powerstats)) //output
 
 
 
-## Asynchronous
+## Asynchronous Programming
 
-**Metaphoric example  **
+**Metaphoric example**
 
 ![image](https://user-images.githubusercontent.com/43184649/236110030-01616521-9100-4941-a679-e7629c5f00a9.png)
 
-### Promises - Asynchronous Programming
+### Promises 
 
 ![image](https://user-images.githubusercontent.com/43184649/236112267-2e970bdb-8795-46e6-8601-75c108bf1868.png)
 
@@ -117,7 +117,7 @@ output
 message : "https://images.dog.ceo/breeds/terrier-bedlington/n02093647_2027.jpg"
 status : "success"
 
-### fetch 
+### Fetch 
 
 Fetch is a promise 
 
@@ -144,6 +144,8 @@ and finally, we do whatever we want with that JSON data
 
  
 ![image](https://user-images.githubusercontent.com/43184649/235785792-b4904578-84ef-44a7-8828-4babe5828631.png)
+
+#### Async & Await 
 
 
 
