@@ -177,3 +177,12 @@ const getDog = async () => {
 
 ![image](https://user-images.githubusercontent.com/43184649/236122066-5cbfb94a-1b58-43ec-a53c-0c0e1c74ef58.png)
 
+If you want to replace the previous example with  Async & Await :
+
+![image](https://user-images.githubusercontent.com/43184649/236126067-61fbafa9-eb34-4aaa-ae64-fe4d89bba6b9.png)
+
+use this:
+
+![image](https://user-images.githubusercontent.com/43184649/236126278-be0e643e-ebd5-43ab-a515-f340c8468881.png)
+
+
