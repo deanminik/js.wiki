@@ -60,7 +60,7 @@ const randomNumber = [100, 200, 300, 400][Math.floor(Math.random() * 4)]
 
 #### Loops
 
-#### map
+##### map
 
 map is a kind of loop that returns an array 
 
@@ -91,7 +91,7 @@ console.log(Object.keys(character.powerstats)) //output
 
 ![image](https://user-images.githubusercontent.com/43184649/236044511-42c411f3-cb00-46ef-8c66-7e732c9bac86.png)
 
-#### Creating my own push array method 
+##### Creating my own push array method 
 ```
 Array.prototype.myPush = function(item) {
   this[this.length] = item 
