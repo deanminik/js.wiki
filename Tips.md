@@ -1,5 +1,40 @@
 Welcome to the js wiki!
 
+
+DOM Document object Model practically HTML itself
+
+## addEventListener
+```
+variable.onclick = () =>{
+    console.log('...')
+}
+
+variable.addEventListener('click', function (){
+  console.log('...')
+})
+
+variable.addEventListener('keyup', function (){
+  console.log('...')
+})
+```
+
+**event or e**
+
+```
+document.addEventListener('keydown', function(event){
+  if(event.key == 'q'){
+    console.log('you pressed q')
+  }
+})
+```
+
+## audio tags <audio></audio> 
+
+```
+variable.getElementById('punch').play()
+```
+
+
 ## Print in console
 
 ```
@@ -77,10 +112,23 @@ array1.forEach(element => console.log(element)); //output '🍌', '🍎', '🍊'
 
 ```
 ##### for
+For loops -> when you KNOW how many times you want to loop 
+
 ```
   for(EachElement in objectOrArray){
     // console.log(stat)
   }
+```
+
+##### While
+While loops -> when you are NOT SURE how many times you want to loop
+
+```
+let num = 0
+while (num < 5) {
+  console.log("looping")
+  num++
+}
 ```
 
 ##### Return an array of another array or object 
