@@ -35,7 +35,7 @@ variable.getElementById('punch').play()
 ```
 
 
-## Print in console
+## Error message in console
 
 ```
 thrown 'this is an error message printed in the console of your browser'
