@@ -2,6 +2,8 @@
 
 Example:
 
+![Screenshot_2023-05-07_18-02-34](https://user-images.githubusercontent.com/43184649/236724365-6850c886-9da4-4e8a-9ac4-774d8e2df81d.png)
+
 ```
 class Bank{
   constructor(balance){
@@ -31,3 +33,6 @@ obj1.deposit(100)
 obj1.withdraw(10)
 obj1.withdraw(1000)
 ```
+
+![image](https://user-images.githubusercontent.com/43184649/236724317-2c1c5254-352d-478f-8c91-0f707d4e678b.png)
+
