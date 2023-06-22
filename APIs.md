@@ -12,7 +12,7 @@ Although AJAX is often associated with jQuery, you may consider using the full j
 **Native XMLHttpRequest**: 
 If you prefer a more low-level approach, you can still use the XMLHttpRequest object, which is the foundation of AJAX. It allows you to make asynchronous requests and handle responses directly. However, compared to newer alternatives like Fetch API and Axios, XMLHttpRequest may require more boilerplate code for handling different types of requests and managing cross-origin requests.
 
-** Libraries/Frameworks**: 
+**Libraries/Frameworks**: 
 Depending on the web development framework you are using, there might be specific libraries or frameworks that provide their own solutions for making asynchronous requests. For example, if you're working with React, you can use libraries like axios or the built-in fetch function.
 
 Ultimately, the choice of alternative will depend on your specific requirements, the complexity of your project, and your familiarity with the technology stack you are working with.
