@@ -265,5 +265,16 @@ or
 
 ![image](https://user-images.githubusercontent.com/43184649/236131370-a4b8f4d1-42d8-4a8e-b46a-652b5ecacf16.png)
 
+##### How to activate many awaits->Promises at the same time?
+
+Normally the awaits->Promises are activated only if the first awaits has been activated 
+
+![image](https://github.com/deanminik/js/assets/43184649/3ee3bdd8-0657-4696-bca3-db4a0ffd5558)
+
+Follow this code to activate the Promises at the same time 
+![image](https://github.com/deanminik/js/assets/43184649/c73abb38-48ca-4c9d-92f1-ea655489c382)
+
+Now we have a collection of Promises 
+
 
 
