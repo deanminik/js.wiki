@@ -272,9 +272,10 @@ Normally the awaits->Promises are activated only if the first awaits has been ac
 ![image](https://github.com/deanminik/js/assets/43184649/3ee3bdd8-0657-4696-bca3-db4a0ffd5558)
 
 Follow this code to activate the Promises at the same time 
-![image](https://github.com/deanminik/js/assets/43184649/c73abb38-48ca-4c9d-92f1-ea655489c382)
+![image](https://github.com/deanminik/js/assets/43184649/bfd2dfe9-c2e9-4603-8d3d-ec1e99c2026b)
 
 Now we have a collection of Promises 
+Important: if you get an error from just one promise of my collection, then the entire resp Promise will return an error 
 
 
 
