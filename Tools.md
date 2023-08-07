@@ -13,6 +13,7 @@ npm install --save-dev parcel
 
 Call you main js. Also this work with css and html files 
 
+Start reading with this command
 ```
 npx parcel custom.js
 ```
