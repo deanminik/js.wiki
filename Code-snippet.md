@@ -57,3 +57,5 @@ Here we assign again the preview code
 	// Iniciar la observación al cargar el documento
 	observarCambios();
 ```
+
+![Peek 2024-01-04 09-58](https://github.com/deanminik/js/assets/43184649/2f40db58-9295-4211-8195-b0f79824e8ac)
