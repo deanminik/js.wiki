@@ -20,7 +20,8 @@ jQuery('.faq .fwpl-result').off('click').on('click', function () {
 ```
 
 
-**This one is the observer **
+**This one is the observer**
+
 Here we assign again the preview code 
 
 ```
