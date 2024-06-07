@@ -1,5 +1,6 @@
 
 ![Peek 2024-06-07 11-43](https://github.com/deanminik/js/assets/43184649/a16631c4-2c73-4c8b-b453-0edd013d3d81)
+
 The code is to affect the child that was clicked
 
 ```
@@ -24,7 +25,7 @@ The code is to affect the child that was clicked
 </style>
 
 <div class="accordion_filtro">
-    <div class="accordion_filtro-item closed"><img src="https://www.conape.go.cr/wp-content/uploads/2024/06/minus.svg"
+    <div class="accordion_filtro-item closed"><img src="/wp-content/uploads/2024/06/minus.svg"
             alt="Minus icon">
         <div class="accordion_filtro-header">País</div>
         <div class="accordion_filtro-content accordion-content-country" style="display: none;">
@@ -32,7 +33,7 @@ The code is to affect the child that was clicked
         </div>
     </div>
 
-    <div class="accordion_filtro-item closed"><img src="https://www.conape.go.cr/wp-content/uploads/2024/06/minus.svg"
+    <div class="accordion_filtro-item closed"><img src="/wp-content/uploads/2024/06/minus.svg"
             alt="Minus icon">
         <div class="accordion_filtro-header">Centro Académico</div>
         <div class="accordion_filtro-content accordion-content-study-center" style="display: none;">
@@ -40,7 +41,7 @@ The code is to affect the child that was clicked
         </div>
     </div>
 
-    <div class="accordion_filtro-item closed"><img src="https://www.conape.go.cr/wp-content/uploads/2024/06/minus.svg"
+    <div class="accordion_filtro-item closed"><img src="/wp-content/uploads/2024/06/minus.svg"
             alt="Minus icon">
         <div class="accordion_filtro-header">Áreas de estudio</div>
         <div class="accordion_filtro-content accordion-content-study-areas" style="display: none;">
